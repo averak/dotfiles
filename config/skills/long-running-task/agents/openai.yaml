@@ -1,6 +1,6 @@
 interface:
   display_name: "Long-running task"
-  short_description: "長時間タスクを安定して遂行するための作業フローを有効化する"
+  short_description: "長時間の作業の進捗と判断の根拠を記録し、会話の圧縮や中断後に再開する"
 
 policy:
   allow_implicit_invocation: true
